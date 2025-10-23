@@ -1,0 +1,169 @@
+/* === General Page Styling === */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff6f8;
+  color: #333;
+  margin: 0;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Heading === */
+h3 {
+  color: #d63384;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* === Input Section === */
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+input[type="text"] {
+  width: 250px;
+  padding: 10px;
+  border: 1.5px solid #f2a7b3;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+
+input[type="text"]:focus {
+  border-color: #d63384;
+  box-shadow: 0 0 5px #f4b0c1;
+}
+
+/* === Buttons === */
+button {
+  background-color: #d63384;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #b02a6e;
+  transform: translateY(-2px);
+}
+
+/* === Suggestions Box === */
+#suggestions {
+  background-color: white;
+  border: 1px solid #f4b0c1;
+  border-radius: 8px;
+  width: 250px;
+  margin-top: 5px;
+  list-style: none;
+  padding: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+#suggestions li {
+  padding: 6px;
+  border-radius: 5px;
+}
+
+#suggestions li:hover {
+  background-color: #ffe2eb;
+  cursor: pointer;
+}
+
+/* === Grocery List: 3 items per row === */
+#resultList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  width: 90%;
+  max-width: 900px;
+}
+
+#resultList li {
+  background-color: white;
+  border: 1px solid #f2a7b3;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+#resultList li:hover {
+  background-color: #ffeaf2;
+  transform: translateY(-2px);
+}
+
+/* === Selected Items === */
+#selectedItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 90%;
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.selected-item {
+  display: inline-block;
+  background-color: #ffe8f1;
+  border-radius: 8px;
+  padding: 8px;
+  width: 200px;
+  text-align: left;
+  font-weight: 500;
+}
+
+/* === Remove Button === */
+#selectedItem button {
+  background-color: #ff7aa2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#selectedItem button:hover {
+  background-color: #e05b8a;
+}
+
+/* === Total Section === */
+#totalDisplay {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+#message {
+  color: red;
+  margin-top: 8px;
+}
+
+/* === Responsive (for phones) === */
+@media (max-width: 768px) {
+  #resultList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  #resultList {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grocery List</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+  <body>
+    <div class="container">
+    <h3>MY GROCERY LIST</h3>
+    
+    <div class="main-content">
+        
+        <div class="left-panel">
+            <label for="name">Item Name</label>
+            <input type="text" id="itemName"  placeholder="Type an item"/><br />
+            <button id="addBtn">Add</button> <br />
+            <p id="suggestions"></p>
+            
+            <h3>Available Items</h3>
+            <ul id="resultList"></ul>
+            <p id="message"></p>
+        </div>
+        
+        <div class="right-panel">
+            <h3>Selected Items</h3>
+            <div id="selectedItem"></div>
+            
+            <button id="totalBtn">Total Amount</button>
+            <p id="totalDisplay"></p>
+        </div>
+        
+    </div>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
